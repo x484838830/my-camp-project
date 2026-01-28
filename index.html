@@ -1,0 +1,852 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>2026-成淵財經啟動營隊：AI共創學ESBI職涯(摯愛)人生風險旅程</title><style>
+/* cspell:disable-file */
+/* webkit printing magic: print all background colors */
+html {
+	-webkit-print-color-adjust: exact;
+}
+* {
+	box-sizing: border-box;
+	-webkit-print-color-adjust: exact;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+@media only screen {
+	body {
+		margin: 2em auto;
+		max-width: 900px;
+		color: rgb(55, 53, 47);
+	}
+}
+
+body {
+	line-height: 1.5;
+	white-space: pre-wrap;
+}
+
+a,
+a.visited {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.pdf-relative-link-path {
+	font-size: 80%;
+	color: #444;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+/* Override strong tags inside headings to maintain consistent weight */
+h1 strong,
+h2 strong,
+h3 strong {
+	font-weight: 600;
+}
+
+.page-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+h1 {
+	font-size: 1.875rem;
+	margin-top: 1.875rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+
+h3 {
+	font-size: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.source {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 1.5em;
+	word-break: break-all;
+}
+
+.callout {
+	border-radius: 10px;
+	padding: 1rem;
+}
+
+figure {
+	margin: 1.25em 0;
+	page-break-inside: avoid;
+}
+
+figcaption {
+	opacity: 0.5;
+	font-size: 85%;
+	margin-top: 0.5em;
+}
+
+mark {
+	background-color: transparent;
+}
+
+.indented {
+	padding-left: 1.5em;
+}
+
+hr {
+	background: transparent;
+	display: block;
+	width: 100%;
+	height: 1px;
+	visibility: visible;
+	border: none;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+img {
+	max-width: 100%;
+}
+
+@media only print {
+	img {
+		max-height: 100vh;
+		object-fit: contain;
+	}
+}
+
+@page {
+	margin: 1in;
+}
+
+.collection-content {
+	font-size: 0.875rem;
+}
+
+.collection-content td {
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.column-list {
+	display: flex;
+	justify-content: space-between;
+}
+
+.column {
+	padding: 0 1em;
+}
+
+.column:first-child {
+	padding-left: 0;
+}
+
+.column:last-child {
+	padding-right: 0;
+}
+
+.table_of_contents-item {
+	display: block;
+	font-size: 0.875rem;
+	line-height: 1.3;
+	padding: 0.125rem;
+}
+
+.table_of_contents-indent-1 {
+	margin-left: 1.5rem;
+}
+
+.table_of_contents-indent-2 {
+	margin-left: 3rem;
+}
+
+.table_of_contents-indent-3 {
+	margin-left: 4.5rem;
+}
+
+.table_of_contents-link {
+	text-decoration: none;
+	opacity: 0.7;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.18);
+}
+
+table,
+th,
+td {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+	border-collapse: collapse;
+}
+
+table {
+	border-left: none;
+	border-right: none;
+}
+
+th,
+td {
+	font-weight: normal;
+	padding: 0.25em 0.5em;
+	line-height: 1.5;
+	min-height: 1.5em;
+	text-align: left;
+}
+
+th {
+	color: rgba(55, 53, 47, 0.6);
+}
+
+ol,
+ul {
+	margin: 0;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+li > ol:first-child,
+li > ul:first-child {
+	margin-block-start: 0.6em;
+}
+
+ul > li {
+	list-style: disc;
+}
+
+ul.to-do-list {
+	padding-inline-start: 0;
+}
+
+ul.to-do-list > li {
+	list-style: none;
+}
+
+.to-do-children-checked {
+	text-decoration: line-through;
+	opacity: 0.375;
+}
+
+ul.toggle > li {
+	list-style: none;
+}
+
+ul {
+	padding-inline-start: 1.7em;
+}
+
+ul > li {
+	padding-left: 0.1em;
+}
+
+ol {
+	padding-inline-start: 1.6em;
+}
+
+ol > li {
+	padding-left: 0.2em;
+}
+
+.mono ol {
+	padding-inline-start: 2em;
+}
+
+.mono ol > li {
+	text-indent: -0.4em;
+}
+
+.toggle {
+	padding-inline-start: 0em;
+	list-style-type: none;
+}
+
+/* Indent toggle children */
+.toggle > li > details {
+	padding-left: 1.7em;
+}
+
+.toggle > li > details > summary {
+	margin-left: -1.1em;
+}
+
+.selected-value {
+	display: inline-block;
+	padding: 0 0.5em;
+	background: rgba(206, 205, 202, 0.5);
+	border-radius: 3px;
+	margin-right: 0.5em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+	white-space: nowrap;
+}
+
+.collection-title {
+	display: inline-block;
+	margin-right: 1em;
+}
+
+.page-description {
+	margin-bottom: 2em;
+}
+
+.simple-table {
+	margin-top: 1em;
+	font-size: 0.875rem;
+	empty-cells: show;
+}
+.simple-table td {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table th {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table-header-color {
+	background: rgb(247, 246, 243);
+	color: black;
+}
+.simple-table-header {
+	font-weight: 500;
+}
+
+time {
+	opacity: 0.5;
+}
+
+.icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	max-width: 1.2em;
+	max-height: 1.2em;
+	text-decoration: none;
+	vertical-align: text-bottom;
+	margin-right: 0.5em;
+}
+
+img.icon {
+	border-radius: 3px;
+}
+
+.callout img.notion-static-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.callout p {
+	margin: 0;
+}
+
+.callout h1,
+.callout h2,
+.callout h3 {
+	margin: 0 0 0.6rem;
+}
+
+.user-icon {
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 100%;
+	margin-right: 0.5rem;
+}
+
+.user-icon-inner {
+	font-size: 0.8em;
+}
+
+.text-icon {
+	border: 1px solid #000;
+	text-align: center;
+}
+
+.page-cover-image {
+	display: block;
+	object-fit: cover;
+	width: 100%;
+	max-height: 30vh;
+}
+
+.page-header-icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-header-icon-with-cover {
+	margin-top: -0.72em;
+	margin-left: 0.07em;
+}
+
+.page-header-icon img {
+	border-radius: 3px;
+}
+
+.link-to-page {
+	margin: 1em 0;
+	padding: 0;
+	border: none;
+	font-weight: 500;
+}
+
+p > .user {
+	opacity: 0.5;
+}
+
+td > .user,
+td > time {
+	white-space: nowrap;
+}
+
+input[type="checkbox"] {
+	transform: scale(1.5);
+	margin-right: 0.6em;
+	vertical-align: middle;
+}
+
+p {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+.image {
+	border: none;
+	margin: 1.5em 0;
+	padding: 0;
+	border-radius: 0;
+	text-align: center;
+}
+
+.code,
+code {
+	background: rgba(135, 131, 120, 0.15);
+	border-radius: 3px;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 85%;
+	tab-size: 2;
+}
+
+code {
+	color: #eb5757;
+}
+
+.code {
+	padding: 1.5em 1em;
+}
+
+.code-wrap {
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.code > code {
+	background: none;
+	padding: 0;
+	font-size: 100%;
+	color: inherit;
+}
+
+blockquote {
+	font-size: 1em;
+	margin: 1em 0;
+	padding-left: 1em;
+	border-left: 3px solid rgb(55, 53, 47);
+}
+
+blockquote.quote-large {
+	font-size: 1.25em;
+}
+
+.bookmark {
+	text-decoration: none;
+	max-height: 8em;
+	padding: 0;
+	display: flex;
+	width: 100%;
+	align-items: stretch;
+}
+
+.bookmark-title {
+	font-size: 0.85em;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 1.75em;
+	white-space: nowrap;
+}
+
+.bookmark-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.bookmark-info {
+	flex: 4 1 180px;
+	padding: 12px 14px 14px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.bookmark-image {
+	width: 33%;
+	flex: 1 1 180px;
+	display: block;
+	position: relative;
+	object-fit: cover;
+	border-radius: 1px;
+}
+
+.bookmark-description {
+	color: rgba(55, 53, 47, 0.6);
+	font-size: 0.75em;
+	overflow: hidden;
+	max-height: 4.5em;
+	word-break: break-word;
+}
+
+.bookmark-href {
+	font-size: 0.75em;
+	margin-top: 0.25em;
+}
+
+.sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol"; }
+.code { font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace; }
+.serif { font-family: Lyon-Text, Georgia, ui-serif, serif; }
+.mono { font-family: iawriter-mono, Nitti, Menlo, Courier, monospace; }
+.pdf .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK JP'; }
+.pdf:lang(zh-CN) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK SC'; }
+.pdf:lang(zh-TW) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK TC'; }
+.pdf:lang(ko-KR) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK KR'; }
+.pdf .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.pdf .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK JP'; }
+.pdf:lang(zh-CN) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK SC'; }
+.pdf:lang(zh-TW) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK TC'; }
+.pdf:lang(ko-KR) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK KR'; }
+.pdf .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.highlight-default {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.highlight-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.highlight-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.highlight-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.highlight-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.highlight-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.highlight-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.highlight-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.highlight-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.highlight-default_background {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray_background {
+	background: rgba(42, 28, 0, 0.07);
+}
+.highlight-brown_background {
+	background: rgba(139, 46, 0, 0.086);
+}
+.highlight-orange_background {
+	background: rgba(224, 101, 1, 0.129);
+}
+.highlight-yellow_background {
+	background: rgba(211, 168, 0, 0.137);
+}
+.highlight-teal_background {
+	background: rgba(0, 100, 45, 0.09);
+}
+.highlight-blue_background {
+	background: rgba(0, 124, 215, 0.094);
+}
+.highlight-purple_background {
+	background: rgba(102, 0, 178, 0.078);
+}
+.highlight-pink_background {
+	background: rgba(197, 0, 93, 0.086);
+}
+.highlight-red_background {
+	background: rgba(223, 22, 0, 0.094);
+}
+.block-color-default {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.block-color-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.block-color-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.block-color-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.block-color-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.block-color-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.block-color-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.block-color-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.block-color-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.block-color-default_background {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray_background {
+	background: rgba(240, 239, 237, 1);
+}
+.block-color-brown_background {
+	background: rgba(245, 237, 233, 1);
+}
+.block-color-orange_background {
+	background: rgba(251, 235, 222, 1);
+}
+.block-color-yellow_background {
+	background: rgba(249, 243, 220, 1);
+}
+.block-color-teal_background {
+	background: rgba(232, 241, 236, 1);
+}
+.block-color-blue_background {
+	background: rgba(229, 242, 252, 1);
+}
+.block-color-purple_background {
+	background: rgba(243, 235, 249, 1);
+}
+.block-color-pink_background {
+	background: rgba(250, 233, 241, 1);
+}
+.block-color-red_background {
+	background: rgba(252, 233, 231, 1);
+}
+.select-value-color-default { background-color: rgba(42, 28, 0, 0.07); }
+.select-value-color-gray { background-color: rgba(28, 19, 1, 0.11); }
+.select-value-color-brown { background-color: rgba(127, 51, 0, 0.156); }
+.select-value-color-orange { background-color: rgba(196, 88, 0, 0.203); }
+.select-value-color-yellow { background-color: rgba(209, 156, 0, 0.282); }
+.select-value-color-green { background-color: rgba(0, 96, 38, 0.156); }
+.select-value-color-blue { background-color: rgba(0, 118, 217, 0.203); }
+.select-value-color-purple { background-color: rgba(92, 0, 163, 0.141); }
+.select-value-color-pink { background-color: rgba(183, 0, 78, 0.152); }
+.select-value-color-red { background-color: rgba(206, 24, 0, 0.164); }
+
+.checkbox {
+	display: inline-flex;
+	vertical-align: text-bottom;
+	width: 16;
+	height: 16;
+	background-size: 16px;
+	margin-left: 2px;
+	margin-right: 5px;
+}
+
+.checkbox-on {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2358A9D7%22%2F%3E%0A%3Cpath%20d%3D%22M6.71429%2012.2852L14%204.9995L12.7143%203.71436L6.71429%209.71378L3.28571%206.2831L2%207.57092L6.71429%2012.2852Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+.checkbox-off {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2214.5%22%20height%3D%2214.5%22%20fill%3D%22white%22%20stroke%3D%22%2336352F%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+	
+</style></head><body><article id="17cde3a6-f59b-809c-b757-c0eb8864c697" class="page sans"><header><img class="page-cover-image" src="https://images.unsplash.com/photo-1496065187959-7f07b8353c55?ixlib=rb-4.1.0&amp;q=85&amp;fm=jpg&amp;crop=entropy&amp;cs=srgb" style="object-position:center 50%"/><div class="page-header-icon page-header-icon-with-cover"><span class="icon">😇</span></div><h1 class="page-title" dir="auto">2026-成淵財經啟動營隊：AI共創學ESBI職涯(摯愛)人生風險旅程</h1><p class="page-description" dir="auto"></p></header><div class="page-body"><div style="display:contents" dir="auto"><p id="2efde3a6-f59b-8080-bc5d-f5ade462ae85" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2efde3a6-f59b-8037-ae5b-c5cd5cc18e94" class="image"><a href="images/IMG_8499.jpeg"><img style="width:600px" src="images/IMG_8499.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8056-ad0e-da4a7806b412" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f4de3a6-f59b-809e-b3ea-edf0d98b1c41" class="image"><a href="images/IMG_3680.jpeg"><img style="width:709.9874877929688px" src="images/IMG_3680.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8068-a1fc-c32bac16fd1c" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f4de3a6-f59b-80ce-9dcc-f795a962d5db" class="image"><a href="images/S__114098181.jpg"><img style="width:710px" src="images/S__114098181.jpg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8017-a1cc-d95c618ef4d3" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-800e-82d5-fc13566b6131" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f4de3a6-f59b-80a9-a05e-e247ddb54a5e" class="image"><a href="images/IMG_0604.jpeg"><img style="width:600px" src="images/IMG_0604.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8073-a2e9-f2ceb99ac3ae" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-808f-b907-da68936019d4" class="">
+</p></div><div style="display:contents" dir="auto"><h1 id="2f4de3a6-f59b-8016-9b70-ca71f90d7030" class="block-color-purple">研習大綱</h1></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80de-851e-ce0ed9d33212" class="">
+</p></div><div style="display:contents" dir="auto"><ul id="2f4de3a6-f59b-8098-8615-f8ce930ec2b1" class="block-color-blue to-do-list"><li><div class="checkbox checkbox-off"></div> <span class="to-do-children-unchecked">安裝AI工具箱</span><div class="indented"></div></li></ul></div><div style="display:contents" dir="auto"><ul id="2f4de3a6-f59b-80ec-b80b-c9916e53d166" class="block-color-teal to-do-list"><li><div class="checkbox checkbox-off"></div> <span class="to-do-children-unchecked">數位財經素養</span><div class="indented"></div></li></ul></div><div style="display:contents" dir="auto"><ul id="2f4de3a6-f59b-8097-a570-d9d1fd8a67bf" class="block-color-purple to-do-list"><li><div class="checkbox checkbox-off"></div> <span class="to-do-children-unchecked">AI財經素養現象學</span><div class="indented"></div></li></ul></div><div style="display:contents" dir="auto"><ul id="2f4de3a6-f59b-8005-827b-df58f7e6c731" class="block-color-orange to-do-list"><li><div class="checkbox checkbox-off"></div> <span class="to-do-children-unchecked">AI共創學財經素養</span><div class="indented"></div></li></ul></div><div style="display:contents" dir="auto"><ul id="2f4de3a6-f59b-808a-967a-c5439818f2fc" class="block-color-pink to-do-list"><li><div class="checkbox checkbox-off"></div> <span class="to-do-children-unchecked">HI生物智能+AI人工智慧協作</span><div class="indented"></div></li></ul></div><div style="display:contents" dir="auto"><ul id="2f4de3a6-f59b-8013-8564-d421d93d5c09" class="block-color-gray to-do-list"><li><div class="checkbox checkbox-off"></div> <span class="to-do-children-unchecked">ESBI職涯人生風險旅程</span><div class="indented"></div></li></ul></div><div style="display:contents" dir="auto"><ul id="2f4de3a6-f59b-8009-983c-cc98c67ddc86" class="block-color-red to-do-list"><li><div class="checkbox checkbox-off"></div> <span class="to-do-children-unchecked">閱讀借命與提示工程+LMM+AI Agent</span><div class="indented"></div></li></ul></div><div style="display:contents" dir="auto"><ul id="2f4de3a6-f59b-8093-b441-d2864c8066f4" class="block-color-pink to-do-list"><li><div class="checkbox checkbox-off"></div> <span class="to-do-children-unchecked">NodebookLM實作競賽(組隊5-6人一組)</span><div class="indented"></div></li></ul></div><div style="display:contents" dir="auto"><ul id="2f4de3a6-f59b-80c4-8386-d71dd328b2c0" class="block-color-yellow to-do-list"><li><div class="checkbox checkbox-off"></div> <span class="to-do-children-unchecked">附件</span><div class="indented"></div></li></ul></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8000-bfaa-ea4ff86e3f86" class="">
+</p></div><div style="display:contents" dir="auto"><h1 id="2f4de3a6-f59b-80de-a089-dd3113a36b59" class="block-color-purple">安裝AI工具箱</h1></div><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-800a-8bcb-e43897c6ada7" class="column-list"><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-807f-bb33-c581aba9908b" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="2f4de3a6-f59b-80be-8c91-e46eef96be42" class="image"><a href="images/S__114040863.jpg"><img style="width:709.9874877929688px" src="images/S__114040863.jpg"/></a></figure></div></div></div><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-8055-aab1-ef541110050b" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="2f4de3a6-f59b-805e-af78-da56ffba4188" class="image"><a href="images/S__114040864.jpg"><img style="width:709.9874877929688px" src="images/S__114040864.jpg"/></a></figure></div></div></div></div></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8025-b177-cafdf4c3a545" class="">
+</p></div><div style="display:contents" dir="auto"><h1 id="2f4de3a6-f59b-80c0-b5a1-f746e11ead03" class="block-color-purple">數位財經素養</h1></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-802f-8ef0-eddc2320de9e" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f4de3a6-f59b-8039-8257-c9335c6e4174" class="image"><a href="images/IMG_0605.jpeg"><img style="width:600px" src="images/IMG_0605.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-808b-bf30-e37129200afd" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80d0-8950-e97ce9e1ab84" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f4de3a6-f59b-8078-9df6-d558922b6b7d" class="image"><a href="images/IMG_0606.jpeg"><img style="width:600px" src="images/IMG_0606.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8093-8f40-c93490536b01" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8066-8e6a-fe81a70c4178" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2e9de3a6-f59b-803a-9699-d684b2f621dd" class="image"><a href="images/IMG_8727.jpeg"><img style="width:600px" src="images/IMG_8727.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80cf-bdd6-ed0c8cb47a3c" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-802b-81f7-c9416d890b7d" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2eede3a6-f59b-807c-8b0f-fda2cac3fd1a" class="image"><a href="images/IMG_6859.jpeg"><img style="width:600px" src="images/IMG_6859.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80fd-b4d7-e9f15d7bca28" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f2de3a6-f59b-80ea-a165-c29136db4653" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2eede3a6-f59b-80fd-bd25-d6320cd25d51" class="image"><a href="images/IMG_9558.png"><img style="width:600px" src="images/IMG_9558.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8099-b04a-c1d80d0a810b" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-80d0-b00f-c5fc7bbca99a" class="image"><a href="images/IMG_0319.jpeg"><img style="width:600px" src="images/IMG_0319.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-803a-bd74-df87fb2d2ad4" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-806a-b83b-f2c8c5c34532" class="image"><a href="images/IMG_0318.jpeg"><img style="width:600px" src="images/IMG_0318.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8063-b93c-ecfab2b53335" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-8041-8757-c01455459cfd" class="image"><a href="images/IMG_0324.jpeg"><img style="width:600px" src="images/IMG_0324.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80c4-a56e-e1bb7c7e0c93" class="">
+</p></div><div style="display:contents" dir="auto"><h1 id="2f4de3a6-f59b-804e-bc9b-f08f737239a6" class="block-color-purple">AI財經素養現象學</h1></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8031-b1bc-c7951e9e759a" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f4de3a6-f59b-8001-abc0-eb320bfca4d4" class="image"><a href="images/S__114089987.jpg"><img style="width:710px" src="images/S__114089987.jpg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8078-9760-f613eb014cb5" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80c0-89af-e8426bd4b3a2" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f1de3a6-f59b-8064-861c-fbb62042e743" class="image"><a href="images/IMG_0176.jpeg"><img style="width:600px" src="images/IMG_0176.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80c3-86be-ee948c657b8d" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8037-96aa-c4ed918cea6e" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-809f-a1a0-e0122ca0523f" class="image"><a href="images/IMG_0263.jpeg"><img style="width:600px" src="images/IMG_0263.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80cc-b20d-f4f731f43292" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-807c-892e-dd30b66f900f" class="image"><a href="images/IMG_0290.jpeg"><img style="width:600px" src="images/IMG_0290.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80bb-b949-c367c79e849f" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-8020-a18a-ffe539893999" class="image"><a href="images/IMG_0266.jpeg"><img style="width:600px" src="images/IMG_0266.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-806b-94da-ee23bd98b613" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f2de3a6-f59b-80f5-a1e1-c1956328e03e" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-8078-a4a9-d7ab070044f3" class="image"><a href="images/IMG_0317.jpeg"><img style="width:600px" src="images/IMG_0317.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80fd-84b9-dc2742ca79bb" class="">
+</p></div><div style="display:contents" dir="auto"><h1 id="2f4de3a6-f59b-80ec-a0b6-ce72dba74a3f" class="block-color-purple">AI共創學財經素養</h1></div><div style="display:contents" dir="auto"><p id="2f2de3a6-f59b-8065-bc34-ddd8ca91b439" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f3de3a6-f59b-806a-ac49-dd60509e3a3d" class="image"><a href="images/IMG_0505.png"><img style="width:600px" src="images/IMG_0505.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80bd-9ae7-cda952aa9e88" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8078-b429-c54e5d1ee558" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80bf-9948-d34cf80a5af4" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f3de3a6-f59b-80d5-bac6-c29c80e2c7ee" class="image"><a href="images/IMG_0490.png"><img style="width:600px" src="images/IMG_0490.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80a3-bc2b-e45ad75d033e" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-805b-a04e-d2105b64724f" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f3de3a6-f59b-8005-9284-ca865b03f2df" class="image"><a href="images/IMG_0501.jpeg"><img style="width:600px" src="images/IMG_0501.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8058-84dd-d51aa0455871" class="">
+</p></div><div style="display:contents" dir="auto"><h1 id="2f4de3a6-f59b-807c-a884-f41fb85b9227" class="block-color-purple">HI生物智能+AI人工智慧協作</h1></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80a4-b103-f454510fcc24" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8052-8d4d-dfd75c2885e3" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80dc-8c34-e05e79fcf036" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8037-b61b-e3ca712a9d88" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f4de3a6-f59b-801f-84d6-c52214d893c6" class="image"><a href="images/S__114089988.jpg"><img style="width:709.9750366210938px" src="images/S__114089988.jpg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80ac-b08c-f9c82ea38cfe" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80ca-a20c-e55aeebe493c" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f4de3a6-f59b-803d-ad22-d0e6a7265bc9" class="image"><a href="images/S__114098182.jpg"><img style="width:710px" src="images/S__114098182.jpg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-809c-a5a5-e8758a8a071d" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80da-b4f6-d96f19f90491" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-800a-bf98-d92b60c649b9" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2ecde3a6-f59b-8070-ad3c-ca7ef67714bf" class="image"><a href="images/IMG_9189.png"><img style="width:600px" src="images/IMG_9189.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8079-8029-d4d6e73f466f" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8081-8393-f8a2ccfc9e5d" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2eede3a6-f59b-8008-8bff-e8e22c35ccee" class="image"><a href="images/IMG_9585.jpeg"><img style="width:600px" src="images/IMG_9585.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8072-bc66-f4281175b539" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2efde3a6-f59b-806f-a66b-dd3d0c685866" class="image"><a href="images/IMG_9841.png"><img style="width:600px" src="images/IMG_9841.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80bf-a99a-efb2e0cab5c8" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-80c6-8601-e6c63d081a25" class="image"><a href="images/IMG_0261.jpeg"><img style="width:600px" src="images/IMG_0261.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-803b-893c-f3b0ff8defa7" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8064-bddf-faa4ef222dcd" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f1de3a6-f59b-80a2-aec1-e9386fc7850f" class="image"><a href="images/IMG_0178.jpeg"><img style="width:600px" src="images/IMG_0178.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8049-bb2c-f54860f2962f" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f0de3a6-f59b-8057-b985-cbcfe81d731c" class="image"><a href="images/IMG_9971.jpeg"><img style="width:600px" src="images/IMG_9971.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8036-a2eb-f400d3fbd256" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8082-8bcf-d3f563e320fb" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2ecde3a6-f59b-8081-86f6-d8208024429a" class="image"><a href="images/IMG_9185.jpeg"><img style="width:600px" src="images/IMG_9185.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80a1-a290-c2a99ce71040" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80c3-beb7-d2e39d47012d" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-80c8-8688-f8ab4b78e06a" class="image"><a href="images/IMG_0289.jpeg"><img style="width:600px" src="images/IMG_0289.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8041-89c4-ed895a2e48e0" class="">
+</p></div><div style="display:contents" dir="auto"><h1 id="2f4de3a6-f59b-804c-9a2a-d039f3ffff43" class="block-color-purple">職涯人生風險旅程</h1></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8092-9ec2-e3b021d8d9ff" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8057-befe-fced9127604b" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-8096-b086-db2180e71e45" class="image"><a href="images/IMG_0309.jpeg"><img style="width:600px" src="images/IMG_0309.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f2de3a6-f59b-80d0-b5d9-e1b54cc580fd" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-800a-8a7a-d0c796d2467b" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f4de3a6-f59b-80e6-b5fd-e164fa48cf36" class="image"><a href="images/IMG_0508.jpeg"><img style="width:600px" src="images/IMG_0508.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f2de3a6-f59b-8041-b366-c4e40bef5e97" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80d3-9ce5-c148700d2937" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f2de3a6-f59b-80ed-bd22-e57f9a8e38ff" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-8017-a7e3-d6504c42d53f" class="image"><a href="images/IMG_0300.jpeg"><img style="width:600px" src="images/IMG_0300.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8039-b750-f518ebaa7789" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-807d-816b-ee746660ca0f" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-802d-9146-c9bc3e47e4c1" class="image"><a href="images/IMG_0301.jpeg"><img style="width:600px" src="images/IMG_0301.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80f6-88ff-fb70415624b4" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-805f-94f6-db7db1732046" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-8044-8914-f44766fea6c6" class="image"><a href="images/IMG_5269.jpeg"><img style="width:600px" src="images/IMG_5269.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8093-bdc6-fcceec68b2ec" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-800d-867f-eb1f2d193c28" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-806c-a5fe-f913a28204e7" class="image"><a href="images/IMG_5270.jpeg"><img style="width:600px" src="images/IMG_5270.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80e8-a152-ff3f55b69a80" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-8010-b33c-dcf9687a4b81" class="image"><a href="images/IMG_5271.jpeg"><img style="width:600px" src="images/IMG_5271.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80ef-abcf-f30d97e00c3d" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-80eb-b38e-d071d91d1cfd" class="image"><a href="images/IMG_0305.jpeg"><img style="width:600px" src="images/IMG_0305.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80a1-b37b-fcab77f6be33" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-80e5-a091-eb54251b38fd" class="image"><a href="images/IMG_0306.jpeg"><img style="width:600px" src="images/IMG_0306.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8037-8c51-d6571829322b" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-8048-96d2-c0ea6436ba8a" class="image"><a href="images/IMG_0307.jpeg"><img style="width:600px" src="images/IMG_0307.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8023-9a7c-e47de36b5ebe" class="">
+</p></div><div style="display:contents" dir="auto"><h1 id="2f4de3a6-f59b-80a6-ac1b-c226c086ab14" class="block-color-purple">閱讀借命與提示工程+LMM+AI Agent</h1></div><div style="display:contents" dir="auto"><p id="2f2de3a6-f59b-803a-8b04-e7ee0aa7f85f" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-80cb-9911-eddf5a795b42" class="image"><a href="images/IMG_0326.jpeg"><img style="width:600px" src="images/IMG_0326.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f2de3a6-f59b-8073-a2c9-c1177c9d0eef" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f3de3a6-f59b-803c-96ec-e59612b9b153" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f3de3a6-f59b-80bf-85f3-f700103e2915" class="image"><a href="images/IMG_0425.jpeg"><img style="width:600px" src="images/IMG_0425.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-803d-8733-cd6326c1f9d1" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f3de3a6-f59b-80f6-a0ca-c0342312ef0a" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f3de3a6-f59b-8071-bc40-f64356e3b3cd" class="image"><a href="images/IMG_0462.jpeg"><img style="width:600px" src="images/IMG_0462.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f3de3a6-f59b-80ab-a7c0-e8535467550b" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-802c-a7cf-e1aa2afe94f1" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f3de3a6-f59b-8007-9cd0-ca27f8211dab" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f3de3a6-f59b-8010-947a-e040591e717e" class="image"><a href="images/IMG_0433.png"><img style="width:600px" src="images/IMG_0433.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80a7-8e09-e989d6a01997" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80d2-ba43-d71b4f2d17b1" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f3de3a6-f59b-804a-942a-db907798223f" class="image"><a href="images/IMG_0434.png"><img style="width:600px" src="images/IMG_0434.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8046-9c9f-cf25801126ad" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80ae-a967-d4b86162aa5c" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f3de3a6-f59b-80ac-a666-ccf52328b841" class="image"><a href="images/IMG_0435.png"><img style="width:600px" src="images/IMG_0435.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8026-b087-e3b48a31bb0f" class="">
+</p></div><div style="display:contents" dir="auto"><h1 id="2f4de3a6-f59b-80ba-a88e-f2c25322043e" class="block-color-purple">NodebookLM實作競賽</h1></div><div style="display:contents" dir="auto"><p id="2f3de3a6-f59b-8000-9775-f6a81b409ca2" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f3de3a6-f59b-804e-a53c-cdc6cde32d2f"><div class="source"><a href="images/AI%E5%85%B1%E5%89%B5%E5%AD%B8%EF%BD%9C%E9%96%B1%E8%AE%80%E4%BA%94%E6%9B%B8%E6%BF%BE%E9%8F%A1__NotebookLM%E8%AA%9E%E5%A2%83__%E8%81%B7%E6%B6%AF%E9%9A%AA_%E6%97%85%E7%A8%8B_%E6%88%90%E6%B7%B5%E7%87%9F%E9%9A%8A%E5%AF%A6%E4%BD%9C%E6%8C%87%E5%BC%95.pdf">attachment:5db00e3e-565d-4691-b193-7e789c0758b5:AI共創學｜閱讀五書濾鏡__NotebookLM語境__職涯險_旅程_成淵營隊實作指引.pdf</a></div></figure></div><div style="display:contents" dir="auto"><p id="2f3de3a6-f59b-804a-892c-eb1fbe46715a" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f3de3a6-f59b-8029-970b-f4bf81660960" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f3de3a6-f59b-808a-b3f1-ff114313500a" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f3de3a6-f59b-8022-a54d-ed2adc26ef40"><div class="source"><a href="images/%E6%88%90%E6%B7%B5%E9%AB%98%E4%B8%AD%E5%AF%92%E5%81%87%E7%87%9F%EF%BC%883%E5%B0%8F%E6%99%82%EF%BC%89__AI%E5%85%B1%E5%89%B5__%E8%81%B7%E6%B6%AF%E4%BA%BA%E7%94%9F%E9%A2%A8%E9%9A%AA%E6%97%85%E7%A8%8B.pdf">attachment:a59f2b18-93da-4263-b4f3-9eb993bb731c:成淵高中寒假營（3小時）__AI共創__職涯人生風險旅程.pdf</a></div></figure></div><div style="display:contents" dir="auto"><p id="2f3de3a6-f59b-800b-bed3-fbb074357ade" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f3de3a6-f59b-80a5-b572-ffe1b0127805" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f3de3a6-f59b-800d-9e5d-e4aa6d3cccfa" class="">
+</p></div><div style="display:contents" dir="auto"><h1 id="2f4de3a6-f59b-80f2-adf5-f9353677ec4e" class="block-color-purple">附件</h1></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8038-b758-dc38f10aacd0" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f1de3a6-f59b-8096-91ab-e7a9e7364f6c" class="image"><a href="images/IMG_0128.jpeg"><img style="width:600px" src="images/IMG_0128.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8033-997d-c1858878f8f7" class="">
+</p></div><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-800b-8023-eccd09515cfe" class="column-list"><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-807d-9682-e525d03ab3b4" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="2f1de3a6-f59b-802a-b71a-e693eb03e93d" class="image"><a href="images/IMG_0168.png"><img style="width:600px" src="images/IMG_0168.png"/></a></figure></div></div></div><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-80fe-af06-e5cfd0333eba" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="2f1de3a6-f59b-80b9-bb22-e6da2cd8f174" class="image"><a href="images/IMG_0144.png"><img style="width:600px" src="images/IMG_0144.png"/></a></figure></div></div></div></div></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8026-87de-c303420060cc" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80c5-a2f8-c8167cb5dbd6" class="">
+</p></div><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-80ec-9d66-e0214ff0eab7" class="column-list"><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-80b5-8a99-c241e8e428c7" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="2f1de3a6-f59b-80b2-9dbd-c4c43f2d4f9a" class="image"><a href="images/IMG_0145.png"><img style="width:600px" src="images/IMG_0145.png"/></a></figure></div></div></div><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-8013-9612-e2adf1d9aec5" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="2f1de3a6-f59b-8027-a7a3-e4ad1fe724cb" class="image"><a href="images/IMG_0146.png"><img style="width:600px" src="images/IMG_0146.png"/></a></figure></div></div></div></div></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-806b-98ad-cb057700e9cf" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-805f-9bb8-d56d4c701fad" class="image"><a href="images/IMG_0293.jpeg"><img style="width:600px" src="images/IMG_0293.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-808f-a8e8-ea182394f61f" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-80e7-8a1a-ea143edab97b" class="image"><a href="images/IMG_0295.jpeg"><img style="width:600px" src="images/IMG_0295.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f2de3a6-f59b-8087-8e85-c2bb515e6e9b" class="">
+</p></div><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-8058-92b9-db27b21d25c5" class="column-list"><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-807b-8be0-f779bf517d1c" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-8064-8dc2-f4f2c7b72400" class="image"><a href="images/IMG_0247.png"><img style="width:600px" src="images/IMG_0247.png"/></a></figure></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-8015-9a33-d1f8cb13f2d1" class="image"><a href="images/IMG_0250.png"><img style="width:600px" src="images/IMG_0250.png"/></a></figure></div></div></div><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-8015-8d35-ec3e429844eb" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-8091-800a-fa9433edbb82" class="image"><a href="images/IMG_0249.png"><img style="width:600px" src="images/IMG_0249.png"/></a></figure></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-80b1-a936-d39edaba18a2" class="image"><a href="images/IMG_0248.png"><img style="width:600px" src="images/IMG_0248.png"/></a></figure></div></div></div></div></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8054-b0fe-ea0516d3242e" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f1de3a6-f59b-80ea-8549-da2716b31d3e" class="image"><a href="images/IMG_0139.jpeg"><img style="width:600px" src="images/IMG_0139.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80b2-877e-de586aa678de" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f1de3a6-f59b-8076-965d-de4227056689" class="image"><a href="images/IMG_0130.jpeg"><img style="width:600px" src="images/IMG_0130.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-800c-8df3-df551f78166d" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f2de3a6-f59b-80db-969d-cde328566ea2" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2f2de3a6-f59b-80bd-b53b-f7b286613e5f" class="image"><a href="images/IMG_0246.png"><img style="width:600px" src="images/IMG_0246.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="2f2de3a6-f59b-8070-9ca4-fd2b5c89d5d4" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2ebde3a6-f59b-8022-af0d-ecbc8f9c4f8d" class="">
+</p></div><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-80ff-b230-c0a1d6a92f11" class="column-list"><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-803f-b80f-e6748615f89d" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="2ebde3a6-f59b-80e5-b690-ed00b42af884" class="image"><a href="images/IMG_9042.jpeg"><img style="width:600px" src="images/IMG_9042.jpeg"/></a></figure></div></div></div><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-80bd-b99c-d247f3d45b0b" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="2ebde3a6-f59b-80de-98bd-d96b36fdd068" class="image"><a href="images/IMG_9043.png"><img style="width:600px" src="images/IMG_9043.png"/></a></figure></div></div></div></div></div><div style="display:contents" dir="auto"><p id="2ebde3a6-f59b-8016-a45f-cec8879f942d" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2ebde3a6-f59b-80fc-8252-dcbcf9fc69a9" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2ebde3a6-f59b-8025-9bd0-d63c777fdf05" class="image"><a href="images/IMG_9044.jpeg"><img style="width:600px" src="images/IMG_9044.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2ebde3a6-f59b-803c-a1e0-e9b7240583e4" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2ebde3a6-f59b-8030-9fa3-fa57b353ea10" class="">
+</p></div><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-80aa-adbe-df914fe45ef5" class="column-list"><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-8068-85dc-cb5ddf50a5f1" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="2ebde3a6-f59b-8074-928c-d98c70d6c76a" class="image"><a href="images/IMG_9101.png"><img style="width:600px" src="images/IMG_9101.png"/></a></figure></div></div></div><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-8000-8b17-dc841a4671f3" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="2ebde3a6-f59b-8086-ba34-f221bbcca9e9" class="image"><a href="images/IMG_9103.jpeg"><img style="width:600px" src="images/IMG_9103.jpeg"/></a></figure></div></div></div></div></div><div style="display:contents" dir="auto"><p id="2ebde3a6-f59b-801c-b941-dee92676d16a" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2ebde3a6-f59b-80ca-a7eb-fc8fea76ed1f" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-80e5-9131-f2b14e9eaf7f" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2ebde3a6-f59b-805a-81c2-f91d36d4e096" class="">
+</p></div><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-8061-a35d-ceed2437d5ed" class="column-list"><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-807b-801b-dcbbed36098d" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="2ebde3a6-f59b-80b7-a1ed-f97b67e304d1" class="image"><a href="images/IMG_9120.jpeg"><img style="width:600px" src="images/IMG_9120.jpeg"/></a></figure></div></div></div><div style="display:contents" dir="auto"><div id="2f4de3a6-f59b-8063-9cfb-dbfaaa2a9bac" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="2e8de3a6-f59b-80e2-afd5-ce139bab9590" class="image"><a href="images/IMG_8643.jpeg"><img style="width:600px" src="images/IMG_8643.jpeg"/></a></figure></div></div></div></div></div><div style="display:contents" dir="auto"><p id="2e9de3a6-f59b-8043-81b9-dd34a5231661" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2ecde3a6-f59b-804a-98c8-d309595518e4" class="image"><a href="images/IMG_9237.jpeg"><img style="width:600px" src="images/IMG_9237.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2e9de3a6-f59b-80df-8329-d077b934a45a" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2e9de3a6-f59b-8097-8f21-d0348b940adf" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2e9de3a6-f59b-8042-9407-d8a66a30af7a" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2e9de3a6-f59b-80bb-8792-eb8d1c61c07f" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2ecde3a6-f59b-8000-9555-f3d4de6640aa" class="image"><a href="images/IMG_9242.jpeg"><img style="width:600px" src="images/IMG_9242.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2e9de3a6-f59b-80dc-8ce9-f06316531fab" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="2efde3a6-f59b-80e7-a54e-d73e8b325fb7" class="image"><a href="images/IMG_9842.jpeg"><img style="width:600px" src="images/IMG_9842.jpeg"/></a></figure></div><div style="display:contents" dir="auto"><p id="2e9de3a6-f59b-8090-97af-da3bb2a2b148" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2eede3a6-f59b-80c8-ab28-cd69beed2333" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2eede3a6-f59b-804a-9caa-fa5e936af80c" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2efde3a6-f59b-8069-a856-d6332b046e7b" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2efde3a6-f59b-80b2-a9bc-db21946dfc09" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2efde3a6-f59b-80e7-bc93-cdf8ac5c3c33" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2efde3a6-f59b-8062-a98e-c5d018e80d3d" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2efde3a6-f59b-8061-9851-dcd5a1f8ba1f" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2efde3a6-f59b-805a-af98-e141f48381c0" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2e9de3a6-f59b-8094-8c28-de8fe1ac5f7c" class="">
+</p></div><div style="display:contents" dir="auto"><p id="e3b4765a-e1f0-4327-95d1-1d28a968a678" class="">
+</p></div><div style="display:contents" dir="auto"><p id="2f4de3a6-f59b-8045-9a0b-c3f3b4c989ef" class="">
+</p></div><div style="display:contents" dir="auto"><p id="73690c44-6aee-4783-aa1d-0f4fa6fbb7b8" class="">
+</p></div></div></article><span class="sans" style="font-size:14px;padding-top:2em"></span></body></html>
